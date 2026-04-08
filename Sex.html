@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ese Hombre - Querétaro 2026</title>
+  <style>
+    body {
+      background-color: #0b0b0b;
+      color: #e0e0e0;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px;
+      background-color: #111;
+      border-bottom: 1px solid #333;
+      animation: glitch 3s infinite;
+    }
+
+    h1 {
+      font-size: 40px;
+      letter-spacing: 3px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+      line-height: 1.7;
+    }
+
+    .highlight {
+      text-align: center;
+      font-size: 22px;
+      margin: 40px 0;
+      color: #ff4444;
+    }
+
+    img {
+      display: block;
+      margin: 30px auto;
+      width: 250px;
+      filter: grayscale(100%) contrast(120%);
+      animation: flicker 2s infinite;
+    }
+
+    button {
+      display: block;
+      margin: 40px auto;
+      padding: 12px 20px;
+      background-color: #111;
+      color: #fff;
+      border: 1px solid #444;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #ff4444;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      border-top: 1px solid #333;
+      margin-top: 40px;
+      font-size: 14px;
+      color: #888;
+    }
+
+    @keyframes flicker {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+
+    @keyframes glitch {
+      0% { text-shadow: 2px 0 red; }
+      50% { text-shadow: -2px 0 blue; }
+      100% { text-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>¿HAS SOÑADO CON ÉL?</h1>
+</header>
+
+<div class="container">
+
+  <!-- IMPORTANTE: cambia "imagen.jpg" por el nombre real de tu archivo -->
+  <img src="Screenshot_20260408_112405_com_hihonor_photos_GalleryMain (1).jpg" alt="Ese Hombre">
+
+  <p>En enero de 2026, en Querétaro, un estudiante acudió a consulta con una psicóloga bastante conocida en la ciudad. No iba por algo grave, solo decía tener sueños extraños que se repetían cada semana.</p>
+
+  <p>En una de las sesiones, la psicóloga le pidió que dibujara lo que más recordara de esos sueños.</p>
+
+  <p>El joven tomó el lápiz sin dudar… y dibujó un rostro.</p>
+
+  <p>Era el de un hombre que, según él, aparecía constantemente mientras dormía. A veces no decía nada. Otras veces, le daba consejos sobre decisiones importantes de su vida, como si lo conociera profundamente.</p>
+
+  <p>El estudiante insistía en algo: nunca había visto a ese hombre en la vida real.</p>
+
+  <p>El dibujo quedó sobre el escritorio durante varios días… hasta que ocurrió algo extraño.</p>
+
+  <p>Otro paciente, en una sesión distinta, se quedó congelado al ver el retrato.</p>
+
+  <p><i>“Ese hombre… él también aparece en mis sueños.”</i></p>
+
+  <p>Intrigada, la psicóloga decidió compartir el dibujo con colegas.</p>
+
+  <p>En semanas, más personas comenzaron a reconocer el rostro.</p>
+
+  <p>Algunos decían que solo observaba.<br>Otros afirmaban que hablaba… y advertía cosas que luego pasaban.</p>
+
+  <div class="highlight">Todos lo llaman: “Ese Hombre”.</div>
+
+  <p>Para marzo de 2026, ya había reportes en todo México.</p>
+
+  <p>No compartían nada en común. No había patrón.</p>
+
+  <p>Y lo más inquietante: nadie ha podido identificarlo en la vida real.</p>
+
+  <p><b>Pero algo cambió…</b></p>
+
+  <p class="highlight">Ahora parece saber que lo están buscando.</p>
+
+  <button onclick="reportar()">Reportar que lo he visto</button>
+
+</div>
+
+<footer>
+  <p>Si lo has visto, no estás solo.</p>
+</footer>
+
+<script>
+  function reportar() {
+    alert("Tu reporte ha sido registrado... él ahora sabe de ti.");
+  }
+</script>
+
+</body>
+</html>
